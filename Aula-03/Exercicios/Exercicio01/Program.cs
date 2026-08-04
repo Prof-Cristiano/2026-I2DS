@@ -2,9 +2,15 @@
 {
     private static void Main(string[] args)
     {
-        Console.WriteLine("Digite a Temperatura em Celsius: ");
-        int temperatura = int.Parse(Console.ReadLine());
+       
 
-        Console.WriteLine= (temperatura * 9 / 5) + 32
+        int celsius;
+        Console.Write("Digite a temperatura em Graus Celsius: ");
+        celsius = int.Parse(Console.ReadLine());
+
+        double fahrenheit = (celsius * 9 / 5) + 32;
+
+        Console.WriteLine("A temperatura em Fahrenheit é: " + fahrenheit);
     }
 }
+   
