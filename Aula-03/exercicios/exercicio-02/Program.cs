@@ -25,11 +25,7 @@ Saída:
 
 Resultado: 15
  */
-       
-    }
-}
-
-        double num1;
+   double num1;
         double num2;
         double math;
 
@@ -51,19 +47,26 @@ Resultado: 15
      switch (opcao)
     {
     case 1:
-        Console.WriteLine("A Soma do " "num1" e "num2" igual a "Math");
+        Math = num1 + num2;
+        Console.WriteLine($"A Soma do " {num1} e {num2} igual a {Math});
         break;
-     case 2: 
-        Console.WriteLine("A ")  
+     case 2:
+        Math = num1 - num2; 
+        Console.WriteLine($"A  subtração do " {num1} e {num2} igual a {Math});
+        break;                                                                                                                                                                                                                                                                       ")  
+    } case 3:
+        Math = num1 * num2; 
+        Console.WriteLine($"A    multiplicação do " {num1} e {num2} igual a {Math});
+        break;                                 
+    case 4:
+        Math = num1 / num2; 
+        Console.WriteLine($"A  Divisão do " {num1} e {num2} igual a {Math});
+        break; 
+    default
+        Console.WriteLine(" Opção incorreta!");
+        break;                                
+
+  
     }
-
-
-
-
-
-
-
-
-
-
+}
 
