@@ -7,9 +7,9 @@
         Ola("João");
 
         Console.WriteLine("A soma de 2 mais o 3 é igual a igual a: " + Calcular(2, 3, "+"));
-        Console.WriteLine("A subtração de 2 mais o 3 é igual a igual a: " + Calcular(2, 3, "+"));
-        Console.WriteLine("A multiplicação de 2 mais o 3 é igual a igual a: " + Calcular(2, 3, "+"));
-        Console.WriteLine("A divisão de 2 mais o 3 é igual a igual a: " + Calcular(2, 3, "+"));
+        Console.WriteLine("A subtração de 2 mais o 3 é igual a igual a: " + Calcular(2, 3, "-"));
+        Console.WriteLine("A multiplicação de 2 mais o 3 é igual a igual a: " + Calcular(2, 3, "*"));
+        Console.WriteLine("A divisão de 2 mais o 3 é igual a igual a: " + Calcular(2, 3, "/"));
 
     }
     // Função sem retorno e sem parametros
