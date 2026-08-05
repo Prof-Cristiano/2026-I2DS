@@ -1,13 +1,12 @@
-﻿
-internal class Program
+﻿internal class Program
 {
     private static void Main(string[] args)
     {
         string resposta;
 
+        /* LISTA DE EXERCICIOS - Exercicio 06 */
 
-
-    
+        // Tabuada do numero informado
             Console.Write("Informe um número e descubra sua tabuada: ");
             int numero = int.Parse(Console.ReadLine());
 
@@ -16,7 +15,7 @@ internal class Program
                 Console.WriteLine(numero + " x " + n + " = " + (numero * n));
             }
 
-           
+            // Deseja continuar
 
             Console.Write("Deseja continuar? (S/N): ");
             resposta = Console.ReadLine();
@@ -30,10 +29,13 @@ internal class Program
             {
                 Console.WriteLine(numero + " x " + n + " = " + (numero * n));
             }
+
+            Console.Write("Deseja continuar? (S/N): ");
+            resposta = Console.ReadLine();
         }
 
-        Console.WriteLine("lPrograma finaizado com sucesso.");
-        
-    }
+        Console.WriteLine("Programa finalizado com sucesso.");
+            
+        }
 }
 
